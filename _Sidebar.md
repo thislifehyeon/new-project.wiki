@@ -1,6 +1,6 @@
 * [Home](https://github.com/thislifehyeon/new-project/wiki)
 
-* 팀
+* 개발일지
   * [Worklog](https://github.com/thislifehyeon/new-project/wiki/work-log)
 
 * 기획
