@@ -1,5 +1,5 @@
 <details>
-<summary>이승현(Back-end)</summary>
+<summary>이승현(FULL)</summary>
 
 * [![](https://img.shields.io/badge/GITHUB-thislifehyeon-lightgrey?style=for-the-badge)](https://github.com/thislifehyeon) <br>
 * Position: <strong>Back End</strong> <br>
