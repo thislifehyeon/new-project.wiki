@@ -1,21 +1,16 @@
-* [Home](https://github.com/codestates/only3days-client/wiki)
+# 프로젝트 소개
 
-* 팀
-  * [Worklog](https://github.com/codestates/only3days-client/wiki/work-log)
-  * [Team rule](https://github.com/codestates/only3days-client/wiki/Team-Rule)
+![](https://i.imgur.com/LB9sEam.png)
+<br>
 
-* Git 페이지
-  * [Client](https://github.com/codestates/only3days-client)
-  * [Server](https://github.com/codestates/only3days-server)
 
-* 기획
-  * [Requirements](https://github.com/codestates/only3days-client/wiki/Requirements)
-  * [FlowChart](https://github.com/codestates/only3days-client/wiki/flow-chart)
-  * [Wireframe](https://github.com/codestates/only3days-client/wiki/Wire-Frame)
-  * [DB schema](https://github.com/codestates/only3days-client/wiki/DataBase-schema)
-  * [API Documents](https://github.com/codestates/only3days-client/wiki/API)
-  * [Result(deploy)](https://rouddine.com)
-  
 
-* [Reference](https://github.com/codestates/rouDDine-client/wiki/Reference)
+***
+내가 만들어 내가 쓰는 나만의 운동루틴 🦾<br>
+세트수, 세트 시간, 휴식까지 설정 가능한<br>
+완벽한 나만의 커스터마이징 루틴 매니저<br>
+만든 루틴으로 타이머까지 사용해 보세요! <br>
 
+운동루틴은 이제 **rouDDine**<br>
+
+<br>
