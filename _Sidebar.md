@@ -1,21 +1,13 @@
-* [Home](https://github.com/codestates/only3days-client/wiki)
+* [Home](https://github.com/thislifehyeon/new-project/wiki)
 
 * 팀
-  * [Worklog](https://github.com/codestates/only3days-client/wiki/work-log)
-  * [Team rule](https://github.com/codestates/only3days-client/wiki/Team-Rule)
-
-* Git 페이지
-  * [Client](https://github.com/codestates/only3days-client)
-  * [Server](https://github.com/codestates/only3days-server)
+  * [Worklog](https://github.com/thislifehyeon/new-project/wiki/work-log)
 
 * 기획
-  * [Requirements](https://github.com/codestates/only3days-client/wiki/Requirements)
-  * [FlowChart](https://github.com/codestates/only3days-client/wiki/flow-chart)
-  * [Wireframe](https://github.com/codestates/only3days-client/wiki/Wire-Frame)
-  * [DB schema](https://github.com/codestates/only3days-client/wiki/DataBase-schema)
-  * [API Documents](https://github.com/codestates/only3days-client/wiki/API)
+  * [Requirements](https://github.com/thislifehyeon/new-project/wiki/Requirements)
+  * [FlowChart](https://github.com/thislifehyeon/new-project/wiki/flow-chart)
+  * [Wireframe](https://github.com/thislifehyeon/new-project/wiki/Wire-Frame)
+  * [DB schema](https://github.com/thislifehyeon/new-project/wiki/DataBase-schema)
+  * [API Documents](https://github.com/thislifehyeon/new-project/wiki/API)
   * [Result(deploy)](https://rouddine.com)
   
-
-* [Reference](https://github.com/codestates/rouDDine-client/wiki/Reference)
-
