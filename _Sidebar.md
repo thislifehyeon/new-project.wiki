@@ -1,7 +1,6 @@
 * [Home](https://github.com/thislifehyeon/new-project/wiki)
 
-* 개발일지
-  * [Worklog](https://github.com/thislifehyeon/new-project/wiki/work-log)
+* 개발일지(https://www.notion.so/80eb04ee3bcf4dcfb756de904e24a054)
 
 * 기획
   * [Requirements](https://github.com/thislifehyeon/new-project/wiki/Requirements)
